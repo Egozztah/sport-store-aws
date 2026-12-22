@@ -155,3 +155,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Project build & dependencies
+frontend/dist/
+frontend/node_modules/
+.env.local
+.env.*.local
+.DS_Store
+
+# AWS / IaC
+.aws-sam/
+.terraform/
+*.tfstate*
