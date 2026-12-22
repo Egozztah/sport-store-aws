@@ -1,0 +1,18 @@
+{
+  "Comment": "Custom error responses de CloudFront para enrutamiento SPA (History API). Configuralas en la pestaña 'Error pages' de tu distribución.",
+  "Quantity": 2,
+  "Items": [
+    {
+      "ErrorCode": 403,
+      "ResponsePagePath": "/index.html",
+      "ResponseCode": "200",
+      "ErrorCachingMinTTL": 10
+    },
+    {
+      "ErrorCode": 404,
+      "ResponsePagePath": "/index.html",
+      "ResponseCode": "200",
+      "ErrorCachingMinTTL": 10
+    }
+  ]
+}
